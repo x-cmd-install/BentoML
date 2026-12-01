@@ -26,7 +26,7 @@ Total: **80,955** lines of code across **556** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.3 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,954 · **Forks**: 1,069 · **Open issues**: 1,186 · **Contributors**: 240
+- **Stars**: 8,956 · **Forks**: 1,074 · **Open issues**: 1,187 · **Contributors**: 240
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 3645 · **Open PRs**: 131 · **Closed issues**: 1026 · **Open issues**: 160 · **Commits**: 3770
+- **Releases**: 195 · **Merged PRs**: 3645 · **Open PRs**: 155 · **Closed issues**: 1026 · **Open issues**: 161 · **Commits**: 3770
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 36 | 0 | 9 | 1 |
-| last60d | 2026-10-01 | 1 | 9 | 59 | 0 | 13 | 8 |
-| 90d | 2026-09-01 | 1 | 9 | 72 | 2 | 15 | 9 |
-| last180d | 2026-06-03 | 1 | 15 | 111 | 3 | 23 | 14 |
-| 360d | 2025-12-05 | 10 | 62 | 131 | 18 | 30 | 67 |
-| last720d | 2024-12-10 | 48 | 372 | 131 | 60 | 44 | 389 |
+| 30d | 2026-11-01 | 0 | 1 | 60 | 0 | 10 | 1 |
+| last60d | 2026-10-02 | 1 | 9 | 82 | 0 | 14 | 8 |
+| 90d | 2026-09-02 | 1 | 9 | 95 | 2 | 16 | 9 |
+| last180d | 2026-06-04 | 1 | 15 | 134 | 3 | 24 | 14 |
+| 360d | 2025-12-06 | 10 | 62 | 155 | 18 | 31 | 67 |
+| last720d | 2024-12-11 | 48 | 370 | 155 | 60 | 45 | 385 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for BentoML lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:53:13Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:44:59Z._
