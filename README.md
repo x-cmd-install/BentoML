@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,961 · **Forks**: 1,076 · **Open issues**: 1,187 · **Contributors**: 240
+- **Stars**: 8,962 · **Forks**: 1,076 · **Open issues**: 1,187 · **Contributors**: 240
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 49 | 0 | 6 | 1 |
-| last60d | 2026-10-06 | 1 | 9 | 79 | 0 | 14 | 8 |
-| 90d | 2026-09-06 | 1 | 9 | 91 | 2 | 15 | 9 |
-| last180d | 2026-06-08 | 1 | 15 | 133 | 3 | 24 | 14 |
-| 360d | 2025-12-10 | 10 | 61 | 155 | 18 | 31 | 67 |
-| last720d | 2024-12-15 | 47 | 366 | 155 | 60 | 45 | 377 |
+| 30d | 2026-11-06 | 0 | 1 | 47 | 0 | 5 | 1 |
+| last60d | 2026-10-07 | 1 | 9 | 79 | 0 | 14 | 8 |
+| 90d | 2026-09-07 | 1 | 9 | 91 | 2 | 15 | 9 |
+| last180d | 2026-06-09 | 1 | 15 | 133 | 3 | 24 | 14 |
+| 360d | 2025-12-11 | 10 | 60 | 155 | 18 | 31 | 67 |
+| last720d | 2024-12-16 | 47 | 361 | 155 | 60 | 44 | 377 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for BentoML lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:16:24Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:57:08Z._
