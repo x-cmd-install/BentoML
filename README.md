@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 3645 · **Open PRs**: 161 · **Closed issues**: 1026 · **Open issues**: 163 · **Commits**: 3770
+- **Releases**: 195 · **Merged PRs**: 3645 · **Open PRs**: 159 · **Closed issues**: 1026 · **Open issues**: 163 · **Commits**: 3770
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 52 | 0 | 4 | 0 |
-| last60d | 2026-10-16 | 1 | 8 | 86 | 0 | 14 | 7 |
-| 90d | 2026-09-16 | 1 | 9 | 101 | 0 | 16 | 8 |
-| last180d | 2026-06-18 | 1 | 15 | 142 | 3 | 26 | 14 |
-| 360d | 2025-12-20 | 10 | 54 | 160 | 18 | 32 | 58 |
-| last720d | 2024-12-25 | 46 | 343 | 160 | 59 | 46 | 360 |
+| 30d | 2026-11-16 | 0 | 0 | 50 | 0 | 4 | 0 |
+| last60d | 2026-10-17 | 1 | 8 | 84 | 0 | 14 | 7 |
+| 90d | 2026-09-17 | 1 | 9 | 99 | 0 | 16 | 8 |
+| last180d | 2026-06-19 | 1 | 15 | 139 | 3 | 26 | 14 |
+| 360d | 2025-12-21 | 10 | 54 | 158 | 18 | 32 | 58 |
+| last720d | 2024-12-26 | 46 | 338 | 158 | 59 | 46 | 358 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for BentoML lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:16:10Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:24:29Z._
