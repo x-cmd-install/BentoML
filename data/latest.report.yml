@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.4.40"
   latestRelease: "v1.4.40"
   latestPrerelease: "v1.4.0a2"
-  collectedAt: 2027-01-01T07:24:02Z
+  collectedAt: 2027-01-02T06:54:32Z
 timeline:
   created: 2019-04-02
   lastCommit: 2026-11-17
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-10-23
   lastPrerelease: 2025-02-14
 popularity:
-  star: 9001
+  star: 9002
   watcher: 80
-  fork: 1114
+  fork: 1115
   release: 195
   contributor: 240
-  pullRequest: 4407
-  issue: 1201
+  pullRequest: 4415
+  issue: 1203
 language:
   Python: 2943761
   Shell: 48432
@@ -35,63 +35,63 @@ language:
 totalBytes: 3036356
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 51
+    openPR: 59
     closedIssue: 0
-    openIssue: 14
+    openIssue: 16
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 1
-    openPR: 105
+    openPR: 111
     closedIssue: 0
-    openIssue: 24
+    openIssue: 25
     commit: 1
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
     mergedPR: 9
-    openPR: 128
+    openPR: 136
     closedIssue: 0
-    openIssue: 28
+    openIssue: 30
     commit: 8
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 1
     mergedPR: 15
-    openPR: 172
+    openPR: 179
     closedIssue: 2
-    openIssue: 34
+    openIssue: 36
     commit: 14
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 9
     mergedPR: 49
-    openPR: 195
+    openPR: 202
     closedIssue: 15
-    openIssue: 44
+    openIssue: 46
     commit: 54
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 44
     mergedPR: 323
-    openPR: 195
+    openPR: 202
     closedIssue: 54
-    openIssue: 58
+    openIssue: 60
     commit: 335
 total:
   release: 195
   mergedPR: 3645
-  openPR: 196
+  openPR: 203
   closedIssue: 1026
-  openIssue: 175
+  openIssue: 177
   commit: 3770
 ---
 path: /home/runner/.x-repo/github.com/bentoml/BentoML
-collectedAt: 2027-01-01T07:24:07Z
+collectedAt: 2027-01-02T06:54:38Z
 loc:
   Python:
     code: 71678
